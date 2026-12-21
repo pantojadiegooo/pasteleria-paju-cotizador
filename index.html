@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b11e65">
+  <title>Personaliza tu pastel | Pastelería Paju</title>
+  <meta name="description" content="Diseña tu pastel personalizado, comparte referencias y prepara una solicitud de cotización detallada para tu celebración.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="./assets/paju-logo.webp" type="image/webp">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./quote-pdf.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="paju-announcement">Entregas en CDMX y zonas cercanas · Recolección en Xochimilco</div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Pastelería Paju, inicio">
+        <img class="paju-logo" src="./assets/paju-logo.webp" alt="Logotipo de Pastelería Paju" width="100" height="100">
+        <span class="paju-brand-name"><strong>Pastelería Paju</strong><small>Arte en repostería</small></span>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="https://pastelesfondant.com/" target="_blank" rel="noopener noreferrer">Inicio</a>
+        <a href="https://pastelesfondant.com/collections/all" target="_blank" rel="noopener noreferrer">Catálogo</a>
+        <a href="#cotizador" aria-current="page">Cotizar</a>
+        <a href="#como-funciona">Cómo pedir</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="header-cta" href="#cotizador">Cotizar mi pastel</a>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">PASTELERÍA PAJU · XOCHIMILCO</p>
+        <h1>Tu pastel, a tu estilo.<br>Hecho para celebrar.</h1>
+        <p>Diseños de fondant para cumpleaños, bodas, XV años, bautizos y baby shower. Personaliza tu idea y prepara tu cotización para nuestro equipo.</p>
+      </div>
+      <div class="hero-visual">
+        <img src="./assets/fondant-hero.webp" alt="Ejemplo ilustrativo de un pastel de fondant rosa con osito, lazo y flores" width="1024" height="1536" fetchpriority="high">
+        <span class="hero-caption">Inspiración de diseño</span>
+      </div>
+    </section>
+    <section class="experience" id="cotizador" aria-label="Cotizador personalizado">
+      <div class="experience-heading">
+        <h2>Personaliza tu pastel</h2>
+        <div class="demo-actions"><span class="demo-note">Demostración interactiva</span><button type="button" id="demoFill" class="demo-fill">Probar con un ejemplo</button></div>
+      </div>
+      <nav class="stepper" id="stepper" aria-label="Pasos del cotizador"></nav>
+      <div class="workspace">
+        <section class="form-card" aria-label="Detalles de la solicitud">
+          <div id="wizardBody" aria-live="polite"></div>
+          <div class="wizard-nav">
+            <button type="button" class="button secondary" id="prevBtn">Anterior</button>
+            <button type="button" class="button primary" id="nextBtn">Siguiente</button>
+          </div>
+        </section>
+        <aside class="summary-card" aria-label="Resumen actualizado de tu pedido">
+          <div class="card-heading">
+            <div class="summary-kicker">TU COTIZACIÓN</div>
+            <h2>Así va tu pedido</h2>
+            <p>Los detalles que elijas aparecerán aquí.</p>
+          </div>
+          <div id="liveSummary" aria-live="polite"></div>
+          <div class="progress">
+            <div id="progressLabel">Paso 1 de 6</div>
+            <div class="progress-track" role="progressbar" aria-label="Avance en el cotizador"><div id="progressFill"></div></div>
+          </div>
+          <p class="summary-disclaimer">Recomendamos solicitar tu pastel con 8 días de anticipación. El precio, el diseño y la disponibilidad se confirman con nuestro equipo.</p>
+        </aside>
+      </div>
+    </section>
+    <section class="how-it-works" id="como-funciona">
+      <div class="how-heading"><h2>Cómo pedir tu pastel</h2><p>Crea tu solicitud y confirma los detalles con nuestra pastelería antes de reservar.</p></div>
+      <div class="how-grid">
+        <article class="how-item"><h3>Cotiza tu diseño</h3><p>Comparte la fecha, las porciones y una o varias referencias. Confirmamos los detalles y el precio.</p></article>
+        <article class="how-item"><h3>Reserva tu pedido</h3><p>Una vez confirmado, reserva con el 50% de anticipo. Consulta las opciones de pago con nuestro equipo.</p></article>
+        <article class="how-item"><h3>Disfruta tu celebración</h3><p>Liquida el saldo y recoge tu pastel en Xochimilco o solicita envío a domicilio, sujeto a cobertura.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="contacto">
+    <div class="paju-footer-grid">
+      <div class="paju-footer-brand"><img src="./assets/paju-logo.webp" width="100" height="100" alt="Pastelería Paju"><div><h2>Pastelería Paju</h2><p>Arte en repostería · Xochimilco, CDMX</p></div></div>
+      <div><h3>Visítanos</h3><p>Calz. Arenal 610, Santa María Tepepan, Xochimilco, 16020, CDMX.</p><p>Lunes a sábado · 10:00 a 18:30<br>Domingos cerrado</p></div>
+      <div><h3>Contacto</h3><a href="tel:+525555245281">55 5524 5281</a><a href="https://wa.me/525539877496" target="_blank" rel="noopener noreferrer">WhatsApp: 55 3987 7496</a><a href="https://pastelesfondant.com/collections/all" target="_blank" rel="noopener noreferrer">Ver catálogo oficial</a><a href="https://pastelesfondant.com/policies/privacy-policy" target="_blank" rel="noopener noreferrer">Política de privacidad</a></div>
+    </div>
+    <div class="paju-footer-bottom"><p>Demostración de Grupo Castillo. Las imágenes de inspiración y opciones son ilustrativas; no se confirma ni se envía automáticamente un pedido.</p><a href="https://pastelesfondant.com/" target="_blank" rel="noopener noreferrer">Ir a la tienda oficial</a></div>
+  </footer>
+  <noscript>Para utilizar el cotizador, activa JavaScript en tu navegador.</noscript>
+</body>
+</html>
